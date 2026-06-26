@@ -1,0 +1,16 @@
+button {
+    color: white;   
+    background-color: #007bff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    align-items: center;
+}
+
+h1{
+    color: #333;
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+    align-items: center;
+}
