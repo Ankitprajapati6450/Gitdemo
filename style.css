@@ -1,6 +1,6 @@
 button {
     color: white;   
-    background-color: #007bff;
+    background-color: #134cae;
     border: none;
     padding: 10px 20px;
     font-size: 16px;
@@ -9,7 +9,7 @@ button {
 }
 
 h1{
-    color: #333;
+    color: #4636ab;
     font-family: Arial, sans-serif;
     font-size: 24px;
     align-items: center;
